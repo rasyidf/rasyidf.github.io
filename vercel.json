@@ -1,7 +1,6 @@
 {
 	"$schema": "https://openapi.vercel.sh/vercel.json",
 	"version": 2,
-	"alias": "rasyid.dev",
 	"cleanUrls": true,
 	"public": true,
 	"regions": [
