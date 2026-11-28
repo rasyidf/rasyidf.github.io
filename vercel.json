@@ -1,9 +1,10 @@
 {
 	"$schema": "https://openapi.vercel.sh/vercel.json",
-	"version": 2,
-	"alias": "rasyid.dev",
+	"framework": null,
+	"installCommand": "",
+	"buildCommand": "",
+	"outputDirectory": "redirect",
 	"cleanUrls": true,
-	"public": true,
 	"regions": [
 		"sin1"
 	],
